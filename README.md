@@ -18,7 +18,7 @@ DSH installs plugins from a registry package name or a Git address. Because this
 2. Paste the address for the version you want:
 
 ```text
-git+https://github.com/Asti-Z/dsh-plugins.git#__PLUGIN_COMMIT__&path:/packages/dsh-memory-bank
+git+https://github.com/Asti-Z/dsh-plugins.git#2e977a5e8ac0e2e4e23b7084ae0b2042cdba4206&path:/packages/dsh-memory-bank
 ```
 
 3. Install. No npm account is required; DSH fetches the plugin and its runtime dependencies directly.

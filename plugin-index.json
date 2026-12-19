@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Plugins",
+    "zh": "DSH 插件"
+  },
+  "description": {
+    "en": "Open-source plugins for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 的开源插件。"
+  },
+  "metadata": {
+    "categories": {
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "zh": "记忆"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-memory-bank",
+      "title": {
+        "en": "DSH Memory Bank",
+        "zh": "DSH 记忆库"
+      },
+      "description": {
+        "en": "Persistent per-preset memory, structured vault, diary archive, and session recall.",
+        "zh": "按预设持久化记忆、结构化记忆库、日记归档与会话回忆。"
+      },
+      "author": "Asti-Z",
+      "homepage": "https://github.com/Asti-Z/dsh-plugins/tree/main/packages/dsh-memory-bank",
+      "repository": {
+        "url": "https://github.com/Asti-Z/dsh-plugins",
+        "directory": "packages/dsh-memory-bank"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "memory",
+          "vault",
+          "diary",
+          "session-recall"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797701995,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Asti-Z/dsh-plugins",
+            "commit": "2e977a5e8ac0e2e4e23b7084ae0b2042cdba4206",
+            "path": "packages/dsh-memory-bank"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
