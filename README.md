@@ -35,6 +35,8 @@ https://raw.githubusercontent.com/Asti-Z/dsh-plugins/main/plugin-index.json
 
 `plugin-index.json` pins every listed version to a commit. It is optional; the direct Git install above works without it.
 
+Discover requires the experimental **Custom plugin indexes** bundle to be enabled (Plugins → Experimental plugins).
+
 ## Repository layout
 
 ```text
