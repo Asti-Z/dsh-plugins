@@ -1,0 +1,12 @@
+# Persistent memory, vault, diary, and session recall for DeepSeek Harness.
+# This bundle installs only the memory capability; it does not add agent presets.
+- insert:
+    - id: dsh-memory-bank
+      name: 'dsh-memory-bank'
+      config:
+        memoryCharLimit: 12000
+        userCharLimit: 8000
+        memoryNudgeInterval: 10
+        backupKeep: 5
+        recentSessionMessages: 6
+        recentSessionChars: 2000
